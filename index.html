@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SassyPantsAhoy ✨ Handmade Joy & Cheeky Gifts</title>
+    <meta name="description" content="Discover playful handmade gifts, accessories, and joyful creations at SassyPantsAhoy. Cheeky, colourful, and utterly delightful treasures for fun-loving souls.">
+    
+    <meta property="og:title" content="SassyPantsAhoy ✨ Handmade Joy & Cheeky Gifts">
+    <meta property="og:description" content="Discover playful handmade gifts, accessories, and joyful creations. Cheeky, colourful, and utterly delightful treasures for fun-loving souls.">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/FF5FA2/FFFFFF?text=SassyPantsAhoy">
+    <meta property="og:type" content="website">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: #333;
+            background: linear-gradient(135deg, #FFE5F0 0%, #E5D9F2 50%, #F8F8FF 100%);
+            min-height: 100vh;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 4rem 1rem 3rem;
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            font-weight: 900;
+            background: linear-gradient(135deg, #FF5FA2 0%, #6C63FF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+        
+        .tagline {
+            font-size: clamp(1.2rem, 4vw, 1.8rem);
+            color: #6C63FF;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 4px rgba(255, 95, 162, 0.1);
+        }
+        
+        .intro {
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            color: #555;
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            line-height: 1.8;
+        }
+        
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+            padding: 0 1rem;
+        }
+        
+        .link-card {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 8px 24px rgba(255, 95, 162, 0.15);
+            text-align: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none;
+            display: block;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .link-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #FF5FA2, #6C63FF, #FFD84D);
+            transform: translateX(-100%);
+            transition: transform 0.4s ease;
+        }
+        
+        .link-card:hover::before {
+            transform: translateX(0);
+        }
+        
+        .link-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 16px 40px rgba(255, 95, 162, 0.25);
+        }
+        
+        .link-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            display: block;
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+        }
+        
+        .link-card.instagram .link-icon {
+            background: linear-gradient(135deg, #FF5FA2, #6C63FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .link-card.facebook .link-icon {
+            color: #6C63FF;
+        }
+        
+        .link-card.etsy .link-icon {
+            color: #FFD84D;
+            text-shadow: 0 2px 8px rgba(255, 216, 77, 0.4);
+        }
+        
+        .link-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        
+        .link-description {
+            font-size: 0.95rem;
+            color: #666;
+        }
+        
+        .contact-section {
+            text-align: center;
+            margin: 4rem 0 3rem;
+            padding: 3rem 2rem;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 32px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .contact-section h2 {
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            color: #FF5FA2;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+        
+        .email-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF5FA2, #6C63FF);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 700;
+            box-shadow: 0 8px 24px rgba(255, 95, 162, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .email-link:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 12px 32px rgba(255, 95, 162, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem 1rem 3rem;
+            color: #666;
+        }
+        
+        .footer-message {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        
+        .footer-message::before,
+        .footer-message::after {
+            content: '✨';
+            margin: 0 0.5rem;
+        }
+        
+        .copyright {
+            font-size: 0.9rem;
+            color: #888;
+        }
+        
+        @media (max-width: 768px) {
+            .links-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .hero {
+                padding: 3rem 1rem 2rem;
+            }
+            
+            .contact-section {
+                padding: 2rem 1.5rem;
+                margin: 3rem 0 2rem;
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .hero h1 {
+            animation: fadeIn 0.8s ease-in, float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="hero">
+            <h1>SassyPantsAhoy</h1>
+            <p class="tagline">Where Cheeky Meets Charming ✨</p>
+            <p class="intro">
+                Handmade treasures, playful accessories, and gifts that spark joy. 
+                Every creation is crafted with love, sass, and a whole lot of colour. 
+                Perfect for anyone who loves life with a cheeky smile! 🎨💖
+            </p>
+        </section>
+        
+        <div class="links-grid">
+            <a href="https://instagram.com/sassypantsahoy" target="_blank" rel="noopener" class="link-card instagram">
+                <span class="link-icon">📸</span>
+                <div class="link-title">Instagram</div>
+                <div class="link-description">Daily doses of colour, sass & behind-the-scenes magic</div>
+            </a>
+            
+            <a href="https://www.etsy.com/shop/sassypantsahoy" target="_blank" rel="noopener" class="link-card etsy">
+                <span class="link-icon">🛍️</span>
+                <div class="link-title">Etsy Shop</div>
+                <div class="link-description">Browse our full collection of handmade delights</div>
+            </a>
+        </div>
+        
+        <section class="contact-section">
+            <h2>Let's Chat!</h2>
+            <a href="mailto:hello@sassypantsahoy.com" class="email-link">hello@sassypantsahoy.com</a>
+        </section>
+        
+        <footer>
+            <p class="footer-message">Thanks for stopping by, you wonderful human!</p>
+            <p class="copyright">&copy; 2026 SassyPantsAhoy. Handmade with love & a sprinkle of sass.</p>
+        </footer>
+    </div>
+</body>
+</html>
